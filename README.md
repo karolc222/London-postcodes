@@ -809,16 +809,6 @@ LondonPostcodesDSA/
 
 ---
 
-##  Contact & Support
-
-For questions, suggestions, or contributions:
-
-- **Project Repository:** [GitHub URL]
-- **Email:** [Your Email]
-- **University Course:** Data Structures & Algorithms
-
----
-
 ##  License
 
 This project was created for educational purposes as part of a university coursework assignment.
